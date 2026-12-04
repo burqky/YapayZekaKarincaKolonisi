@@ -1,0 +1,27 @@
+# Gizli API anahtarları ve ortam değişkenleri (UYARI1: Repoya gönderilmez)
+.env
+.streamlit/secrets.toml
+
+# Üretilen grafik ve önbellek dosyaları
+figure/
+data/cache/
+
+# Python önbellek ve sanal ortam dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+
+# Jupyter Notebook kontrol noktaları
+.ipynb_checkpoints/
+
+# IDE ve işletim sistemi dosyaları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
